@@ -1,0 +1,13 @@
+# Never commit live data, credentials or generated working files.
+.env
+.env.*
+*.key
+*.pem
+__pycache__/
+*.pyc
+.venv/
+radar-data/
+radar-reports/
+reports/
+logs/
+examples/synthetic-input.json

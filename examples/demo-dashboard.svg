@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560">
+<rect width="1000" height="560" fill="#0d1728" rx="18"/>
+<rect x="30" y="30" width="940" height="500" rx="14" fill="#111f33" stroke="#273d55"/>
+<g font-family="Arial,sans-serif" fill="#e4edf7">
+<text x="64" y="79" font-size="28" font-weight="bold">US FINANCIAL STRESS RADAR</text>
+<text x="64" y="108" font-size="14" letter-spacing="1" fill="#f3b860">SYNTHETIC DATA · EDUCATIONAL DEMO ONLY</text>
+<text x="64" y="166" font-size="15" fill="#9eb5ca" letter-spacing="1">RELATIVE STRESS SCORE</text>
+<text x="64" y="244" font-size="86" fill="#f3b860" font-weight="bold">54.47<tspan font-size="27" fill="#7590a6"> /100</tspan></text>
+<text x="66" y="281" font-size="20">WATCH</text><text x="66" y="313" font-size="16" fill="#a6bdcf">Coverage 100% · 19 indicators</text>
+<text x="66" y="345" font-size="15" fill="#a6bdcf">Not a predicted crisis probability.</text>
+<text x="424" y="152" font-size="17" font-weight="bold">MODULE SCORES</text>
+<g font-size="15">
+<text x="424" y="193">Funding</text><rect x="530" y="176" width="340" height="20" rx="10" fill="#253a52"/><rect x="530" y="176" width="111" height="20" rx="10" fill="#53c5c2"/><text x="889" y="193">32.5</text>
+<text x="424" y="247">Credit</text><rect x="530" y="230" width="340" height="20" rx="10" fill="#253a52"/><rect x="530" y="230" width="244" height="20" rx="10" fill="#f3b860"/><text x="889" y="247">71.7</text>
+<text x="424" y="301">Banking</text><rect x="530" y="284" width="340" height="20" rx="10" fill="#253a52"/><rect x="530" y="284" width="270" height="20" rx="10" fill="#e67e80"/><text x="889" y="301">79.5</text>
+<text x="424" y="355">Market</text><rect x="530" y="338" width="340" height="20" rx="10" fill="#253a52"/><rect x="530" y="338" width="63" height="20" rx="10" fill="#53c5c2"/><text x="889" y="355">18.4</text>
+<text x="424" y="409">Macro</text><rect x="530" y="392" width="340" height="20" rx="10" fill="#253a52"/><rect x="530" y="392" width="210" height="20" rx="10" fill="#f3b860"/><text x="889" y="409">61.6</text>
+</g>
+<path d="M64 450 H936" stroke="#2b4058"/><text x="64" y="480" font-size="15" fill="#9eb5ca">Methodology: historical percentile, direction and cross-module confirmation</text>
+<text x="64" y="503" font-size="13" fill="#f3b860">DEMO — generated artificial observations; not live market data.</text>
+</g></svg>
